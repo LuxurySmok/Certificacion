@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luxury Smok | Certificate of Excellence</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* {box-sizing:border-box}
+
+body {
+    margin:0;
+    min-height:100vh;
+    padding:30px;
+    background:#0a0a0a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Montserrat,sans-serif;
+}
+
+.certificate {
+    width:1100px;
+    min-height:770px;
+    padding:55px;
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+    color:#e9d7a9;
+    background:
+      radial-gradient(ellipse at 50% 40%,#29251d 0%,#171510 42%,#090909 100%);
+    border:2px solid #b9944d;
+    outline:1px solid #72572d;
+    outline-offset:-11px;
+    box-shadow:0 20px 80px #000;
+}
+
+.certificate:before {
+    content:"";
+    position:absolute;
+    inset:17px;
+    border:1px solid rgba(197,161,91,.5);
+    pointer-events:none;
+}
+
+.certificate:after {
+    content:"L";
+    position:absolute;
+    font-family:Cinzel,serif;
+    font-size:480px;
+    color:rgba(201,165,93,.035);
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-48%);
+    pointer-events:none;
+}
+
+.content {
+    position:relative;
+    z-index:2;
+}
+
+.ornament {
+    color:#c9a65d;
+    font-size:25px;
+    letter-spacing:12px;
+}
+
+.logo {
+    font-family:Cinzel,serif;
+    font-size:49px;
+    font-weight:600;
+    letter-spacing:12px;
+    color:#e2c17b;
+    text-shadow:0 2px 15px rgba(196,157,76,.3);
+    margin-top:12px;
+}
+
+.logo-sub {
+    font-size:10px;
+    letter-spacing:7px;
+    color:#a99161;
+    margin-top:8px;
+}
+
+.gold-line {
+    width:300px;
+    height:1px;
+    margin:25px auto;
+    background:linear-gradient(90deg,transparent,#d6b56f,#fff0bd,#d6b56f,transparent);
+}
+
+.eyebrow {
+    font-family:Cinzel,serif;
+    letter-spacing:5px;
+    font-size:13px;
+    color:#c9a65d;
+}
+
+h1 {
+    font-family:Cinzel,serif;
+    font-weight:500;
+    font-size:58px;
+    letter-spacing:9px;
+    margin:13px 0 5px;
+    color:#f1dfb4;
+}
+
+.subtitle {
+    font-family:Cinzel,serif;
+    font-size:14px;
+    letter-spacing:5px;
+    color:#b99b60;
+}
+
+.intro {
+    font-size:14px;
+    line-height:2;
+    max-width:780px;
+    margin:26px auto 15px;
+    color:#d2c8b4;
+    font-weight:300;
+}
+
+.store {
+    font-family:Cinzel,serif;
+    font-size:27px;
+    letter-spacing:5px;
+    color:#e6c77f;
+    margin:13px 0;
+}
+
+.brand-row {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:65px;
+    margin:27px auto;
+}
+
+.brand {
+    font-family:Montserrat,sans-serif;
+    font-size:26px;
+    font-weight:600;
+    letter-spacing:3px;
+    color:#e7d3a5;
+}
+
+.brand-caption {
+    font-size:9px;
+    letter-spacing:3px;
+    margin-top:8px;
+    color:#a78b54;
+}
+
+.star {
+    color:#bd9850;
+    font-size:25px;
+}
+
+.description {
+    max-width:820px;
+    margin:22px auto;
+    font-size:13px;
+    line-height:2;
+    font-weight:300;
+    color:#d0c6b4;
+}
+
+.expertise {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:24px 0;
+}
+
+.expertise span {
+    padding:11px 16px;
+    border:1px solid rgba(192,155,81,.6);
+    font-size:9px;
+    letter-spacing:1.5px;
+    color:#e5cc91;
+}
+
+.bottom {
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-top:35px;
+    padding:0 25px;
+}
+
+.sign {
+    width:240px;
+    text-align:center;
+}
+
+.signature {
+    font-family:'Great Vibes',cursive;
+    font-size:37px;
+    color:#e3c47d;
+    height:46px;
+    transform:rotate(-5deg);
+}
+
+.sign-line {
+    height:1px;
+    background:linear-gradient(90deg,transparent,#bd9850,transparent);
+    margin:4px 0 10px;
+}
+
+.sign-label {
+    font-size:10px;
+    letter-spacing:2px;
+    color:#d9c59a;
+}
+
+.sign-small {
+    font-size:9px;
+    color:#9e8961;
+    margin-top:5px;
+    letter-spacing:1px;
+}
+
+.seal {
+    height:105px;
+    width:105px;
+    border:2px solid #bc9853;
+    outline:1px solid #bc9853;
+    outline-offset:4px;
+    border-radius:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:#d9b96e;
+    font-family:Cinzel,serif;
+    transform:rotate(-8deg);
+    background:radial-gradient(#302719,#14110c);
+}
+
+.seal strong {
+    font-size:15px;
+    letter-spacing:2px;
+}
+
+.seal small {
+    font-size:8px;
+    letter-spacing:2px;
+}
+
+.footer {
+    font-size:8px;
+    letter-spacing:2px;
+    color:#80765f;
+    margin-top:26px;
+}
+
+.print {
+    display:block;
+    margin:20px auto 0;
+    padding:12px 25px;
+    background:#b8954f;
+    color:#111;
+    border:0;
+    cursor:pointer;
+    letter-spacing:2px;
+    font-weight:600;
+}
+
+@media print {
+    @page {size:A4 landscape;margin:0}
+    body {padding:0;background:#090909}
+    .certificate {
+        width:297mm;
+        height:210mm;
+        min-height:0;
+        box-shadow:none;
+        padding:43px;
+        print-color-adjust:exact;
+        -webkit-print-color-adjust:exact;
+    }
+    .print {display:none}
+}
+</style>
+</head>
+
+<body>
+
+<div>
+<div class="certificate">
+<div class="content">
+
+<div class="ornament">✦ ━━━━━━━━━ ✦ ━━━━━━━━━ ✦</div>
+
+<div class="logo">LUXURY SMOK</div>
+<div class="logo-sub">EXCELLENCE · INNOVATION · QUALITY</div>
+
+<div class="gold-line"></div>
+
+<div class="eyebrow">DISTINCIÓN INSTITUCIONAL</div>
+
+<h1>CERTIFICADO</h1>
+<div class="subtitle">DE EXCELENCIA Y ESPECIALIZACIÓN</div>
+
+<div class="intro">
+Por medio del presente, <strong>LUXURY SMOK</strong> hace constar
+su especialización comercial en el conocimiento, selección y
+asesoría de tecnologías y productos de las reconocidas marcas:
+</div>
+
+<div class="brand-row">
+    <div>
+        <div class="brand">VOOPOO</div>
+        <div class="brand-caption">TECHNOLOGY</div>
+    </div>
+
+    <div class="star">✦</div>
+
+    <div>
+        <div class="brand">VAPORESSO</div>
+        <div class="brand-caption">INNOVATION</div>
+    </div>
+</div>
+
+<div class="description">
+Distinguida por su compromiso con la selección responsable de
+productos, el conocimiento de perfiles de sabor, la evaluación
+de líquidos comerciales y la orientación especializada sobre
+calidad, composición y compatibilidad de productos.
+</div>
+
+<div class="expertise">
+    <span>SELECCIÓN DE LÍQUIDOS</span>
+    <span>PERFILES DE SABOR</span>
+    <span>ASESORÍA ESPECIALIZADA</span>
+    <span>CONTROL DE CALIDAD</span>
+</div>
+
+<div class="description">
+Una distinción que representa el compromiso de LUXURY SMOK
+con la excelencia en atención, presentación y experiencia
+de sus clientes adultos.
+</div>
+
+<div class="gold-line"></div>
+
+<div class="bottom">
+
+    <div class="sign">
+        <div class="signature">Luxury Smok</div>
+        <div class="sign-line"></div>
+        <div class="sign-label">DIRECCIÓN GENERAL</div>
+        <div class="sign-small">LUXURY SMOK · HUANCAYO</div>
+    </div>
+
+    <div class="seal">
+        <small>EXCELLENCE</small>
+        <strong>LS</strong>
+        <small>QUALITY</small>
+    </div>
+
+    <div class="sign">
+        <div class="signature">2026</div>
+        <div class="sign-line"></div>
+        <div class="sign-label">EDICIÓN ESPECIAL</div>
+        <div class="sign-small">HUANCAYO · PERÚ</div>
+    </div>
+
+</div>
+
+<div class="footer">
+DOCUMENTO DE RECONOCIMIENTO INTERNO · NO CONSTITUYE CERTIFICACIÓN NI AVAL DE VOOPOO O VAPORESSO
+</div>
+
+<div class="ornament" style="margin-top:18px;font-size:17px">
+✦ ━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
+</div>
+
+</div>
+</div>
+
+<button class="print" onclick="window.print()">IMPRIMIR CERTIFICADO</button>
+</div>
+
+</body>
+</html>
